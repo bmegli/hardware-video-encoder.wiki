@@ -29,8 +29,8 @@ You may force the driver to use, e.g.
 
 ```
 # in Ubuntu 20.04 there are two drivers supporting Intel between gen8+ and gen9.5
-# functionality differs
-# e.g. HEVC encoding support comes later with open source build of iHD (generation wise)
+# functionality differ, e.g.
+# HEVC encoding support comes later with open source build of iHD (generation wise)
 LIBVA_DRIVER_NAME=i965 vainfo --display drm --device /dev/dri/renderD128
 LIBVA_DRIVER_NAME=iHD vainfo --display drm --device /dev/dri/renderD128
 ```
