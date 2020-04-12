@@ -39,11 +39,12 @@ LIBVA_DRIVER_NAME=iHD vainfo --display drm --device /dev/dri/renderD128
 
 With support depending on hardware, driver (type and version), libva, and FFmpeg the situation is complex.
 
-For example there are two versions of LattePanda Alpha (KabyLake m3-7Y30 and AmberLake Y m3-8100Y):
+For example there are two versions of LattePanda Alpha.\
+KabyLake m3-7Y30 and AmberLake Y m3-8100Y.
 - m3-7Y30 by default works in Ubuntu 18.04
 - m3-8100Y by default doesn't in Ubuntu 18.04 
 - m3-8100Y by default works in Ubuntu 20.04 with iHD driver and without HEVC encoding
-- m3-8100Y with forced i965 driver works in Ubuntu 20.04 with HEVC and HEVC encoding
+- m3-8100Y with forced i965 driver works in Ubuntu 20.04 with HEVC encoding
 
 So for m3-8100Y and HEVC encoding in Ubuntu 20.04 you would force the driver
 
