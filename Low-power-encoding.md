@@ -4,7 +4,7 @@ The functionality may be limited.
 
 ## Using
 
-To request low power encoding simply pass non-zero `low_power` in `hve_config` when calling `hve_init`.
+To request low power encoding pass non-zero `low_power` in `hve_config` when calling `hve_init`.
 
 ## Support
 
