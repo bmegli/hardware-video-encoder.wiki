@@ -26,6 +26,9 @@ VAProfileH264Main               :	VAEntrypointEncSlice
 VAProfileH264Main               :	VAEntrypointEncSliceLP
 ```
 
+iHD support by generation - [media-driver](https://github.com/intel/media-driver#decodingencoding-features)\
+i965 support by generation - [intel-vaapi-driver](https://github.com/intel/intel-vaapi-driver/blob/master/NEWS)
+
 ## Bitrate control
 
 Low power encoding requires loaded HuC for bitrate control.
