@@ -33,6 +33,9 @@ Low power encoding requires loaded HuC for bitrate control.
 If you try to use rate control mode (e.g. VBR, CBR) without HuC expect error:
 
 ```bash
+# FFmpeg 3.4.8 (Ubuntu 18.04)
+[h264_vaapi @ 0x5619121478a0] Rate control mode 0x4 is not supported (mask: 0x10).
+# FFmpeg 4.2.4 (Ubuntu 20.04)
 [h264_vaapi @ 0x564874b298c0] Driver does not support any RC mode compatible with selected options (supported modes: CQP).
 ```
 
