@@ -1,0 +1,49 @@
+Some Intel platforms support alternative low power encoding path for some profiles.
+
+The functionality may be limited.
+
+## Using
+
+To request low power encoding simply pass non-zero `low_power` in `hve_config` when calling `hve_init`.
+
+## Support
+
+Check support with `vainfo`:
+
+```bash
+vainfo
+# or specify device if you have multiple (e.g. NVIDIA/Intel)
+vainfo --display drm --device /dev/dri/renderD128
+# or specify driver if you have multiple (e.g. Ubuntu 20.04)
+LIBVA_DRIVER_NAME=i965 vainfo --display drm --device /dev/dri/renderD128
+LIBVA_DRIVER_NAME=iHD vainfo --display drm --device /dev/dri/renderD128
+```
+Example output fragment:
+```bash
+# example encoding profile
+VAProfileH264Main               :	VAEntrypointEncSlice
+# example low power encoding profile
+VAProfileH264Main               :	VAEntrypointEncSliceLP
+```
+
+## Bitrate control
+
+Low power encoding requires loaded HuC for bitrate control.
+
+If you try to use rate control mode (e.g. VBR, CBR) without HuC expect error:
+
+```bash
+[h264_vaapi @ 0x564874b298c0] Driver does not support any RC mode compatible with selected options (supported modes: CQP).
+```
+
+For information about loading HuC see [GuC-and-HuC](https://github.com/bmegli/hardware-video-encoder/wiki/GuC-and-HuC).
+
+## Checking at runtime
+
+You may verify if low power encoding is used with `intel_gpu_top`.
+
+```
+sudo intel_gpu_top
+```
+
+While low power encoding your `Render`/`Render busy` will not be affected.
