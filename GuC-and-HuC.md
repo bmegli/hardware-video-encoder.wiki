@@ -26,9 +26,19 @@ dmesg | egrep "drm|i915"
 Loading HuC requires loading GuC.
 
 Create a file `/etc/modprobe.d/i915.conf`
+
+For kernel < 4.16 (default in Ubuntu 18.04)
+
 ```bash
 # enable GuC/HuC (for VAAPI low_power bitrate control)
-options i915 enable_guc_loading=1 enable_guc_submission=1
+options i915 enable_guc_loading=1
+```
+
+For kernel >= 4.16 (default in Ubuntu 20.04) 
+
+```bash
+# enable GuC/HuC (for VAAPI low_power bitrate control)
+options i915 enable_guc=2
 ```
 
 Reboot and check status again.
