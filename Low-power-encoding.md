@@ -20,9 +20,9 @@ LIBVA_DRIVER_NAME=iHD vainfo --display drm --device /dev/dri/renderD128
 ```
 Example output fragment:
 ```bash
-# example encoding profile
+# example H.264 encoding entry point
 VAProfileH264Main               :	VAEntrypointEncSlice
-# example low power encoding profile
+# example H.264 encoding low power entry point
 VAProfileH264Main               :	VAEntrypointEncSliceLP
 ```
 
