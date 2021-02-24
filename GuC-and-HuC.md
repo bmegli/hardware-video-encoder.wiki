@@ -7,7 +7,7 @@ GuC - Graphics Microcontroller
 HuC - HEVC/H.265 Microcontroller 
 
 
-HuC is required for bitrate control in low power VAAPI encoding (also for H.264).
+HuC is required for bitrate control in [low power VAAPI encoding](https://github.com/bmegli/hardware-video-encoder/wiki/Low-power-encoding) (also for H.264).
 
 [More info](https://01.org/linuxgraphics/downloads/firmware)
 
