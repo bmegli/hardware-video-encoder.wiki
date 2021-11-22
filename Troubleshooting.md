@@ -51,3 +51,13 @@ So for m3-8100Y and HEVC encoding in Ubuntu 20.04 you would force the driver
 ```bash
 LIBVA_DRIVER_NAME=i965 ./hve-encode-raw-hevc10 10 /dev/dri/renderD128
 ```
+
+# Older OS with newer hardware
+
+## Ubuntu 18.04 + newer hardware
+
+If you have newer hardware (gen 8+ like m3-8100Y) but have to use Ubuntu 18.04:
+- you may need to install libva and driver from source
+- for iHD driver see instructions by Intel [here](https://github.com/intel/media-driver/wiki/How-to-build-and-use-media-driver%3F)
+  - don't forget missing `sudo make install` after `Build media driver`
+  - don't forget to force iHD driver with `export LIBVA_DRIVER_NAME=iHD`
