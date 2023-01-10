@@ -54,9 +54,9 @@ So for m3-8100Y and HEVC encoding in Ubuntu 20.04 you would force the driver
 LIBVA_DRIVER_NAME=i965 ./hve-encode-raw-hevc10 10 hevc_vaapi /dev/dri/renderD128
 ```
 
-# Older OS with newer hardware
+## Older OS with newer hardware
 
-## Ubuntu 18.04 + newer hardware
+### Ubuntu 18.04 + newer hardware
 
 If you have newer hardware (gen 8+ like m3-8100Y) but have to use Ubuntu 18.04:
 - you may need to install libva and driver from source
