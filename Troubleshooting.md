@@ -1,4 +1,6 @@
-# Devices
+# VAAPI
+
+## Devices
 
 If you have multiple VAAPI devices you may have to specify Intel directly.
 
@@ -12,11 +14,11 @@ vainfo --display drm --device /dev/dri/renderD128
 Once you identify your Intel device run the examples, e.g.
 
 ```bash
-./hve-encode-raw-h264 10 /dev/dri/renderD128
-./hve-encode-raw-hevc10 10 /dev/dri/renderD128
+./hve-encode-raw-h264 10 h264_vaapi /dev/dri/renderD128
+./hve-encode-raw-hevc10 10 hevc_vaapi /dev/dri/renderD128
 ```
 
-# Drivers
+## Drivers
 
 Some devices are supported by more than one driver. Functionality differs.
 
@@ -35,7 +37,7 @@ LIBVA_DRIVER_NAME=i965 vainfo --display drm --device /dev/dri/renderD128
 LIBVA_DRIVER_NAME=iHD vainfo --display drm --device /dev/dri/renderD128
 ```
 
-# Example
+## Example
 
 With support depending on hardware, driver (type and version), libva, and FFmpeg the situation is complex.
 
@@ -49,7 +51,7 @@ KabyLake m3-7Y30 and AmberLake Y m3-8100Y.
 So for m3-8100Y and HEVC encoding in Ubuntu 20.04 you would force the driver
 
 ```bash
-LIBVA_DRIVER_NAME=i965 ./hve-encode-raw-hevc10 10 /dev/dri/renderD128
+LIBVA_DRIVER_NAME=i965 ./hve-encode-raw-hevc10 10 hevc_vaapi /dev/dri/renderD128
 ```
 
 # Older OS with newer hardware
